@@ -11,8 +11,6 @@ Team contract for Team 10
 
 Signed,  
 
-Eric Ford
-
+Eric Ford \n
 Michael Murray
-
 Henry Russel
