@@ -1,5 +1,0 @@
-* An overview of the system that you intend to build, describing at a high level what functionality it will provide, and to what user base.
-
-* A brief discussion of the technologies required (i.e., languages, development tools, testing tools, system/hardware support) to create and test the system. You do not need to provide details on the testing part -- we will learn several testing techniques and tools in this course. You can decide how to test your system later. 
-
-* A discussion of why you believe that it is feasible, for your team, to build this system, given the course deadlines for iterations that have been presented. This discussion should also discuss the qualifications of your team to build the system, the availability of the necessary technological support, and any foreseeable risks that might jeopardize your team’s ability to complete the required engineering tasks.  
