@@ -1,4 +1,4 @@
-Team contract for Team 10
+# Team contract for Team 10
 
 * We agree that we will participate actively in this class project.
 * We agree that all members of our team will be present during the demo for each milestone.
