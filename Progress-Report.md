@@ -41,3 +41,4 @@ None
 
 ## Direction
 * Team will reconvene in a week
+* Implement text deletion feature
