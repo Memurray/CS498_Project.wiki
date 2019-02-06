@@ -21,3 +21,23 @@
 * The project proposal must first be approved by the instructor
 * Team will research Java libraries that will assist in the project
 * Team scheduled a 2nd meeting to begin the project
+
+# 2/6/19
+
+## Meeting Minutes
+* The team held a meeting for 1 hour
+* Team discussed first steps of developing project
+* Team discussed the distinct desired features of the project
+* Team discussed potential challenges of the project
+
+## Attributions
+* Michael provided a framework to build the project functionality on
+* Other group members offered ideas about accomplishing this idea
+* Team set up a GroupMe in order to facilitate communication
+* Henry updated the progress report
+
+## Artifacts
+None
+
+## Direction
+* Team will reconvene in a week
