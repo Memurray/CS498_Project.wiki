@@ -48,15 +48,15 @@ None
 ## Meeting Minutes
 * The team held a meeting for 1 hour
 
-Attributions
+## Attributions
 * Michael wrote an implementation of a text detect and flood fill for text deletion
 * Michael explained the algorithms used to accomplish this
 * Henry offered an idea for how to fix a bug where the center of “O”s is deleted
 * Henry updated the progress report
 
-Artifacts
+## Artifacts
 None
 
-Direction
+## Direction
 * Team will reconvene in a week
 * Fixing bugs for finishing first iteration
