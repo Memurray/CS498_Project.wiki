@@ -10,13 +10,16 @@
 * Text removal
 * Rudimentary background fill
 * Insert new user specified text
+* Improve Usability of UI
 
 ## Iteration 3
 * Improved background pattern recognition for improve background fill
 * Additional text insertion options
+* Further refinements to UI to support massively expanded option sets
 
 ## Iteration 4
 * Font type/size recognition
+* TBD
 
 <br/>
 
