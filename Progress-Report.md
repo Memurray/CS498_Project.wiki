@@ -1,3 +1,25 @@
+# Project Plan
+## Iteration 1
+* Create Basic UI for program interaction
+* All file system access for new image selection
+* Process image for edge detection
+* Automatically select/highlight text
+* Provide rudimentary features for improving automatic detection
+
+## Iteration 2
+* Text removal
+* Rudimentary background fill
+* Insert new user specified text
+
+## Iteration 3
+* Improved background pattern recognition for improve background fill
+* Additional text insertion options
+
+## Iteration 4
+* Font type/size recognition
+
+<br/>
+
 # 2/1/19
 
 ## Meeting Minutes
