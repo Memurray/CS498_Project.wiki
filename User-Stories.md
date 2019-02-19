@@ -2,7 +2,7 @@ User Stories and Prioritization
 
 1:
 Title: Tolerance adjust
-Priority: <Number> <br/><br/>
+Priority: <Number> 
 Units (Story Points): <Number>
 The user is not satisfied with the automatic text replacement, so she uses a slider to adjust the tolerance so that the entirety of the letters are painted over.
 
