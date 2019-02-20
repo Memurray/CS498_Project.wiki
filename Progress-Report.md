@@ -85,3 +85,19 @@ None
 ## Direction
 * Team will reconvene in a week
 * Fixing bugs for finishing first iteration
+
+# 2/20/19
+
+## Meeting Minutes
+* The team held a meeting for 1 hour
+
+## Attributions
+* The team wrote user stories for the program
+* Henry updated the progress report
+
+## Artifacts
+* https://github.com/Memurray/CS498_Project/wiki/User-Stories
+
+## Direction
+* Team will reconvene in a week
+* Starting iteration two
