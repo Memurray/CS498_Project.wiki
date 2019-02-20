@@ -8,33 +8,33 @@ The user is not satisfied with the automatic text replacement, so she uses a sli
 
 2: <br/>
 Title: Text delete<br/>
-Priority: <Number> <br/>
-Units (Story Points): <Number> <br/>
-User opens an image and uses the program to automatically remove the text from the image, preserving the background.
+Priority: 1 <br/>
+Units (Story Points): 13 <br/>
+A user opens an image and uses the program to automatically remove the text from the image, preserving the background.
 
 3: <br/>
 Title: Text replace<br/>
-Priority: <Number><br/>
-Units (Story Points): <Number><br/>
-User opens an image and uses the program to automatically replace text in the image with their own text.
+Priority: 2<br/>
+Units (Story Points): 20 <br/>
+The user opens an image and uses the program to automatically replace text in the image with their own text.
 
 4:<br/>
 Title: Text replace with font detection<br/>
-Priority: <Number> <br/>
-Units (Story Points): <Number> <br/>
-User opens an image and uses the program to automatically replace text in the image with their own text in the same font as the text in the original image.
+Priority: 3 <br/>
+Units (Story Points): 100 <br/>
+The user opens an image and uses the program to automatically replace text in the image with their own text in the same font as the text in the original image.
 
 5: <br/>
 Title: Bounding box <br/>
-Priority: <Number> <br/>
-Units (Story Points): <Number> <br/>
-User drags a box around the text she wants to remove/replace.
+Priority: 1 <br/>
+Units (Story Points): 2 <br/>
+The user drags a box around the text she wants to remove/replace.
 
 6: <br/>
 Title: Font size adjust <br/>
-Priority: <Number> <br/>
-Units (Story Points): <Number> <br/>
-User adjusts a slider to determine the size of text to be detected.
+Priority: 3 <br/>
+Units (Story Points): 2 <br/>
+The user adjusts a slider to determine the size of text to be detected.
 
 7: <br/>
 Title: <UserStory Name> <br/>
