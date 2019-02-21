@@ -69,6 +69,7 @@ None
 * Team will reconvene in a week
 * Implement text deletion feature
 
+
 # 2/13/19
 
 ## Meeting Minutes
@@ -86,6 +87,7 @@ None
 ## Direction
 * Team will reconvene in a week
 * Fixing bugs for finishing first iteration
+
 
 # 2/20/19
 
