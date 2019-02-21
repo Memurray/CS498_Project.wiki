@@ -10,6 +10,7 @@
 * Text removal
 * Rudimentary background fill
 * Insert new user specified text
+* Output results to a new file
 * Improve Usability of UI
 
 ## Iteration 3
