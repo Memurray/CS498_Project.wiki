@@ -48,6 +48,8 @@
 * Team will research Java libraries that will assist in the project
 * Team scheduled a 2nd meeting to begin the project
 
+<br/>
+
 # 2/6/19
 
 ## Meeting Minutes
@@ -69,6 +71,7 @@ None
 * Team will reconvene in a week
 * Implement text deletion feature
 
+<br/>
 
 # 2/13/19
 
@@ -88,6 +91,7 @@ None
 * Team will reconvene in a week
 * Fixing bugs for finishing first iteration
 
+<br/>
 
 # 2/20/19
 
