@@ -94,6 +94,7 @@ None
 
 ## Attributions
 * The team wrote user stories for the program
+* Michael implemented Tolerance Adjust (1 story point)
 * Henry updated the progress report
 
 ## Artifacts
