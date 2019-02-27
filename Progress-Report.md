@@ -109,3 +109,23 @@ None
 ## Direction
 * Team will reconvene in a week
 * Starting iteration two
+
+<br/>
+
+# 2/27/19
+
+## Meeting Minutes
+* The team held a meeting for 1 hour
+
+## Attributions
+* Michael implemented basic background replacement (3 story point)
+* Eric explained the research he did into common background pattern interpolation and extrapolation
+* Henry updated the progress report
+
+## Artifacts
+None
+
+## Direction
+* Team will reconvene in a week
+* Team will continue exploring background replacement techniques
+* Team will implement save to file user story by next meeting
