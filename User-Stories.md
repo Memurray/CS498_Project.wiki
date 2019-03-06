@@ -15,13 +15,13 @@ A user opens an image and uses the program to automatically remove the text from
 **3:** <br/>
 Title: Text replace<br/>
 Priority: 2<br/>
-Units (Story Points): 20 <br/>
+Units (Story Points): 8 <br/>
 The user opens an image and uses the program to automatically replace text in the image with their own text.
 
 **4:**<br/>
 Title: Text replace with font detection<br/>
 Priority: 3 <br/>
-Units (Story Points): 100 <br/>
+Units (Story Points): 20 <br/>
 The user opens an image and uses the program to automatically replace text in the image with their own text in the same font as the text in the original image.
 
 **5:** <br/>
