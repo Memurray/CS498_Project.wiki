@@ -129,3 +129,25 @@ None
 * Team will reconvene in a week
 * Team will continue exploring background replacement techniques
 * Team will implement save to file user story by next meeting
+
+<br/>
+
+# 3/8/19
+
+## Meeting Minutes
+* The team held a meeting for 1 hour
+
+## Attributions
+* Michael added a pixel class and wrote tests
+* The team set up Jenkins to build the maven project from the git repository
+* Henry added functionality to interpolate vertically as well as horizontally
+* Eric added image save functionality
+* Henry updated the progress report
+
+## Artifacts
+* https://github.com/Memurray/CS498_Project/blob/master/test/MyPixelTest.java
+* https://github.com/Memurray/CS498_Project/blob/master/src/pixel.java
+
+## Direction
+* Team will reconvene in two weeks
+* Team will prepare for iteration 2 presentation
