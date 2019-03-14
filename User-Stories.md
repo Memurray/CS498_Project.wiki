@@ -49,16 +49,16 @@ Units (Story Points): 2 <br/>
 Some images can get very large so I want only the most critical options to take up screen space <br/>
 
 **9:** <br/>
-Title: <UserStory Name> <br/>
-Priority: <Number> <br/>
-Units (Story Points): <Number> <br/>
-<UserStory Text> <br/>
+Title: Replacement Option Selection <br/>
+Priority: 2 <br/>
+Units (Story Points): 3 <br/>
+Some images perform better with different background replacement styles so while it's nice to have a good general solution I would like the ability to easily tweak the results to allow me to customize result. <br/>
 
 **10:** <br/>
-Title: <UserStory Name> <br/>
-Priority: <Number> <br/>
-Units (Story Points): <Number> <br/>
-<UserStory Text> <br/>
+Title: Manual Font Selection <br/>
+Priority: 3 <br/>
+Units (Story Points): 5 <br/>
+I would like to be able to have more options on what the new font looks like instead of just mimicking the original. <br/>
 
 **11:** <br/>
 Title: <UserStory Name> <br/>
