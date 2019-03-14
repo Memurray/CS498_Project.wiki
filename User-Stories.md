@@ -1,18 +1,18 @@
 User Stories and Prioritization
 
 **1:**<br/>
-Title: Tolerance adjust <br/>
-Priority: 1 <br/>
-Units (Story Points): 1 <br/>
+**Title:** Tolerance adjust <br/>
+**Priority:**  1 <br/>
+**Units (Story Points):** 1 <br/>
 The user is not satisfied with the automatic text replacement, so she uses a slider to adjust the tolerance so that the entirety of the letters are painted over. <br/>
 **Tasks:**
 * Add slider bar to UI.
 * Refactor to allow configurable tolerance variable.
 
 **2:** <br/>
-Title: Text delete<br/>
-Priority: 1 <br/>
-Units (Story Points): 13 <br/>
+**Title:**  Text delete<br/>
+**Priority:**  1 <br/>
+**Units (Story Points):** 13 <br/>
 A user opens an image and uses the program to automatically remove the text from the image, preserving the background. <br/>
 **Tasks:**
 * Detect Edges.
@@ -22,9 +22,9 @@ A user opens an image and uses the program to automatically remove the text from
 
 
 **3:** <br/>
-Title: Text replace<br/>
-Priority: 2<br/>
-Units (Story Points): 8 <br/>
+**Title:**  Text replace<br/>
+**Priority:**  2<br/>
+**Units (Story Points):** 8 <br/>
 The user opens an image and uses the program to automatically replace text in the image with their own text.
 <br/>
 **Tasks:**
@@ -34,9 +34,9 @@ The user opens an image and uses the program to automatically replace text in th
 * Render text matching user text based on size data.
 
 **4:**<br/>
-Title: Text replace with font detection<br/>
-Priority: 3 <br/>
-Units (Story Points): 20 <br/>
+**Title:**  Text replace with font detection<br/>
+**Priority:**  3 <br/>
+**Units (Story Points):** 20 <br/>
 The user opens an image and uses the program to automatically replace text in the image with their own text in the same font as the text in the original image.
 <br/>
 **Tasks:**
@@ -44,9 +44,9 @@ The user opens an image and uses the program to automatically replace text in th
 * Determine a good way to do this besides more brute-force approaches.
 
 **5:** <br/>
-Title: Bounding box <br/>
-Priority: 1 <br/>
-Units (Story Points): 2 <br/>
+**Title:**  Bounding box <br/>
+**Priority:**  1 <br/>
+**Units (Story Points):** 2 <br/>
 The user drags a box around the text she wants to remove/replace.
 <br/>
 **Tasks:**
@@ -55,9 +55,9 @@ The user drags a box around the text she wants to remove/replace.
 * Refactor code to support subsection of array rendering (only in area selected).
 
 **6:** <br/>
-Title: Font size adjust <br/>
-Priority: 3 <br/>
-Units (Story Points): 2 <br/>
+**Title:**  Font size adjust <br/>
+**Priority:**  3 <br/>
+**Units (Story Points):** 2 <br/>
 The user adjusts a slider to determine the size of text to be detected.
 <br/>
 **Tasks:**
@@ -65,9 +65,9 @@ The user adjusts a slider to determine the size of text to be detected.
 * Refactor code to allow for easily modifiable selection tolerance.
 
 **7:** <br/>
-Title: Save results <br/>
-Priority: 2 <br/>
-Units (Story Points): 2 <br/>
+**Title:**  Save results <br/>
+**Priority:**  2 <br/>
+**Units (Story Points):** 2 <br/>
 As a user of this program I would like to be able to easily save the result of the program to a new image file.
 <br/>
 **Tasks:**
@@ -75,9 +75,9 @@ As a user of this program I would like to be able to easily save the result of t
 * Add event on button to save the image.
 
 **8:** <br/>
-Title: Streamline UI <br/>
-Priority: 3 <br/>
-Units (Story Points): 2 <br/>
+**Title:**  Streamline UI <br/>
+**Priority:**  3 <br/>
+**Units (Story Points):** 2 <br/>
 Some images can get very large so I want only the most critical options to take up screen space.
 <br/>
 **Tasks:**
@@ -85,31 +85,31 @@ Some images can get very large so I want only the most critical options to take 
 * Critical options condensed and streamlined.
 
 **9:** <br/>
-Title: Replacement Option Selection <br/>
-Priority: 2 <br/>
-Units (Story Points): 3 <br/>
+**Title:**  Replacement Option Selection <br/>
+**Priority:**  2 <br/>
+**Units (Story Points):** 3 <br/>
 Some images perform better with different background replacement styles so while it's nice to have a good general solution I would like the ability to easily tweak the results to allow me to customize result. <br/>
 **Tasks:**
 * Add Settings window or file bar option buttons.
 * Resolve order of operation restriction on vertical interpolation.
 
 **10:** <br/>
-Title: Manual Font Selection <br/>
-Priority: 3 <br/>
-Units (Story Points): 5 <br/>
+**Title:**  Manual Font Selection <br/>
+**Priority:**  3 <br/>
+**Units (Story Points):** 5 <br/>
 I would like to be able to have more options on what the new font looks like instead of just mimicking the original. <br/>
 **Tasks:**
 * Add UI elements to allow easy selection of font type and size.
 * Refactor code to allow for easy swapping of this information (not just hardcoded).
 
 **11:** <br/>
-Title: <UserStory Name> <br/>
-Priority: <Number> <br/>
-Units (Story Points): <Number> <br/>
+**Title:**  <UserStory Name> <br/>
+**Priority:**  <Number> <br/>
+**Units (Story Points):** <Number> <br/>
 <UserStory Text> <br/>
 
 **12:** <br/>
-Title: <UserStory Name> <br/>
-Priority: <Number> <br/>
-Units (Story Points): <Number> <br/>
+**Title:**  <UserStory Name> <br/>
+**Priority:**  <Number> <br/>
+**Units (Story Points):** <Number> <br/>
 <UserStory Text> <br/>
