@@ -151,3 +151,21 @@ None
 ## Direction
 * Team will reconvene in two weeks
 * Team will prepare for iteration 2 presentation
+
+<br/>
+
+# 3/20/19
+
+## Meeting Minutes
+* The team held a meeting for 1 hour
+
+## Attributions
+* Michael added basic text replacement
+* Henry updated the progress report
+
+## Artifacts
+* https://github.com/Memurray/CS498_Project/blob/master/src/MyImageObj.java
+
+## Direction
+* Team will reconvene in two weeks
+* Team will prepare for iteration 2 presentation
