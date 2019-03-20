@@ -167,5 +167,5 @@ None
 * https://github.com/Memurray/CS498_Project/blob/master/src/MyImageObj.java
 
 ## Direction
-* Team will reconvene in two weeks
-* Team will prepare for iteration 2 presentation
+* Team will reconvene in a week
+* Team will give iteration 2 presentation
