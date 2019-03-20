@@ -169,3 +169,4 @@ None
 ## Direction
 * Team will reconvene in a week
 * Team will give iteration 2 presentation
+* Starting iteration 3
