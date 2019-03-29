@@ -179,11 +179,11 @@ None
 * The team held a meeting for 1 hour
 
 ## Attributions
-* Michael added basic text replacement
+* Michael did some refactoring/documentation
 * Henry updated the progress report
 
 ## Artifacts
-* https://github.com/Memurray/CS498_Project/blob/master/src/MyImageObj.java
+* 
 
 ## Direction
 * Team will reconvene in a week
