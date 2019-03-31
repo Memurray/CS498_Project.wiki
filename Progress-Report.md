@@ -188,3 +188,6 @@ None
 ## Direction
 * Team will reconvene in a week
 * Team will prepare for iteration 3
+* Michael will work on additional background replacement options
+* Henry will work on Font Setting GUI
+* Eric will work on additional image save options
