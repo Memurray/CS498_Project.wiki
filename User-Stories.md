@@ -1,6 +1,6 @@
 User Stories and Prioritization
 
-**1:**<br/>
+**1:** (Completed Iteration 1) <br/>
 **Title:** Tolerance adjust <br/>
 **Priority:**  1 <br/>
 **Units (Story Points):** 1 <br/>
@@ -9,7 +9,7 @@ The user is not satisfied with the automatic text replacement, so she uses a sli
 * Add slider bar to UI.
 * Refactor to allow configurable tolerance variable.
 
-**2:** <br/>
+**2:** (Completed Iteration 2)  <br/>
 **Title:**  Text delete<br/>
 **Priority:**  1 <br/>
 **Units (Story Points):** 13 <br/>
@@ -21,7 +21,7 @@ A user opens an image and uses the program to automatically remove the text from
 * Interpolate over region to be removed to fill in background.
 
 
-**3:** <br/>
+**3:**  (Completed Iteration 2) <br/>
 **Title:**  Text replace<br/>
 **Priority:**  2<br/>
 **Units (Story Points):** 8 <br/>
@@ -33,7 +33,7 @@ The user opens an image and uses the program to automatically replace text in th
 * Determine height of removed region.
 * Render text matching user text based on size data.
 
-**4:**<br/>
+**4:** (Planned for Iteration 4)<br/>
 **Title:**  Text replace with font detection<br/>
 **Priority:**  3 <br/>
 **Units (Story Points):** 20 <br/>
@@ -43,7 +43,7 @@ The user opens an image and uses the program to automatically replace text in th
 * Match font removed to library of fonts.
 * Determine a good way to do this besides more brute-force approaches.
 
-**5:** <br/>
+**5:**  (Completed Iteration 1) <br/>
 **Title:**  Bounding box <br/>
 **Priority:**  1 <br/>
 **Units (Story Points):** 2 <br/>
@@ -54,7 +54,7 @@ The user drags a box around the text she wants to remove/replace.
 * Render rectangle based on click start and current mouse location.
 * Refactor code to support subsection of array rendering (only in area selected).
 
-**6:** <br/>
+**6:**  (Planned for Iteration 3) <br/>
 **Title:**  Font size adjust <br/>
 **Priority:**  3 <br/>
 **Units (Story Points):** 2 <br/>
@@ -64,7 +64,7 @@ The user adjusts a slider to determine the size of text to be detected.
 * Add a slider.
 * Refactor code to allow for easily modifiable selection tolerance.
 
-**7:** <br/>
+**7:**  (Completed Iteration 2) <br/>
 **Title:**  Save results <br/>
 **Priority:**  2 <br/>
 **Units (Story Points):** 2 <br/>
@@ -74,7 +74,7 @@ As a user of this program I would like to be able to easily save the result of t
 * Add a save button to UI.
 * Add event on button to save the image.
 
-**8:** <br/>
+**8:**  (Work in progress) <br/>
 **Title:**  Streamline UI <br/>
 **Priority:**  3 <br/>
 **Units (Story Points):** 2 <br/>
@@ -84,7 +84,7 @@ Some images can get very large so I want only the most critical options to take 
 * Move non-critical option to top bar, nested menus or auxiliary setting pop-up windows.
 * Critical options condensed and streamlined.
 
-**9:** <br/>
+**9:**  (Completed Iteration 2) <br/>
 **Title:**  Replacement Option Selection <br/>
 **Priority:**  2 <br/>
 **Units (Story Points):** 3 <br/>
@@ -93,7 +93,7 @@ Some images perform better with different background replacement styles so while
 * Add Settings window or file bar option buttons.
 * Resolve order of operation restriction on vertical interpolation.
 
-**10:** <br/>
+**10:**  (Planned for Iteration 3) <br/>
 **Title:**  Manual Font Selection <br/>
 **Priority:**  3 <br/>
 **Units (Story Points):** 5 <br/>
