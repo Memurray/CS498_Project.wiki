@@ -200,6 +200,7 @@ None
 * The team held a meeting for 1 hour
 
 ## Attributions
+* Michael updated user stories
 * Henry fixed issues with Jenkins/Maven
 * Henry updated the progress report
 
