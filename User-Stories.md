@@ -74,7 +74,7 @@ As a user of this program I would like to be able to easily save the result of t
 * Add a save button to UI.
 * Add event on button to save the image.
 
-**8:**  (Work in progress) <br/>
+**8:**  (Completed Iteration 2) <br/>
 **Title:**  Streamline UI <br/>
 **Priority:**  3 <br/>
 **Units (Story Points):** 2 <br/>
@@ -94,7 +94,7 @@ Some images perform better with different background replacement styles so while
 * Resolve order of operation restriction on vertical interpolation.
 
 **10:**  (Planned for Iteration 3) <br/>
-**Title:**  Manual Font Selection <br/>
+**Title:**  Manual Font Type Selection <br/>
 **Priority:**  3 <br/>
 **Units (Story Points):** 5 <br/>
 I would like to be able to have more options on what the new font looks like instead of just mimicking the original. <br/>
@@ -111,8 +111,11 @@ I would like more control over how to save the file, not just .png <br/>
 * Add more filetypes to drop down menu present in the file menu.
 * Automatically adjust filetype append based on filetype selected.
 
-**12:** <br/>
-**Title:**  <UserStory Name> <br/>
-**Priority:**  <Number> <br/>
-**Units (Story Points):** <Number> <br/>
-<UserStory Text> <br/>
+**12:** (Planned for Iteration 3) <br/>
+**Title:**  Text Settings GUI <br/>
+**Priority:**  2 <br/>
+**Units (Story Points):** 5 <br/>
+I would like all of the font and text setting all in one window together with the ability to preview the results. <br/>
+**Tasks:**
+* Create a GUI with all of the text settings appearing together.
+* Refactor code so that changes in GUI will be dynamically updated in render panel.
