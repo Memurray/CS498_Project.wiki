@@ -58,11 +58,11 @@ The user drags a box around the text she wants to remove/replace.
 **Title:**  Font size adjust <br/>
 **Priority:**  3 <br/>
 **Units (Story Points):** 2 <br/>
-The user adjusts a slider to determine the size of text to be detected.
+The user wants to be able to adjust the size of the font manually.
 <br/>
 **Tasks:**
 * Add a slider.
-* Refactor code to allow for easily modifiable selection tolerance.
+* Refactor code to allow for easily modifiable output.
 
 **7:**  (Completed Iteration 2) <br/>
 **Title:**  Save results <br/>
