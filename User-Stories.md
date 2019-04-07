@@ -102,11 +102,14 @@ I would like to be able to have more options on what the new font looks like ins
 * Add UI elements to allow easy selection of font type and size.
 * Refactor code to allow for easy swapping of this information (not just hardcoded).
 
-**11:** <br/>
-**Title:**  <UserStory Name> <br/>
-**Priority:**  <Number> <br/>
-**Units (Story Points):** <Number> <br/>
-<UserStory Text> <br/>
+**11:** (Planned for Iteration 3) <br/>
+**Title:**  More Save Options <br/>
+**Priority:**  3 <br/>
+**Units (Story Points):** 2 <br/>
+I would like more control over how to save the file, not just .png <br/>
+**Tasks:**
+* Add more filetypes to drop down menu present in the file menu.
+* Automatically adjust filetype append based on filetype selected.
 
 **12:** <br/>
 **Title:**  <UserStory Name> <br/>
