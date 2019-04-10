@@ -54,7 +54,7 @@ The user drags a box around the text she wants to remove/replace.
 * Render rectangle based on click start and current mouse location.
 * Refactor code to support subsection of array rendering (only in area selected).
 
-**6:**  (Planned for Iteration 3) <br/>
+**6:**  (Completed Iteration 3) <br/>
 **Title:**  Font size adjust <br/>
 **Priority:**  3 <br/>
 **Units (Story Points):** 2 <br/>
@@ -93,7 +93,7 @@ Some images perform better with different background replacement styles so while
 * Add Settings window or file bar option buttons.
 * Resolve order of operation restriction on vertical interpolation.
 
-**10:**  (Planned for Iteration 3) <br/>
+**10:**  (Completed Iteration 3) <br/>
 **Title:**  Manual Font Type Selection <br/>
 **Priority:**  3 <br/>
 **Units (Story Points):** 5 <br/>
@@ -102,7 +102,7 @@ I would like to be able to have more options on what the new font looks like ins
 * Add UI elements to allow easy selection of font type and size.
 * Refactor code to allow for easy swapping of this information (not just hardcoded).
 
-**11:** (Planned for Iteration 3) <br/>
+**11:** (Completed Iteration 3) <br/>
 **Title:**  More Save Options <br/>
 **Priority:**  3 <br/>
 **Units (Story Points):** 2 <br/>
@@ -111,7 +111,7 @@ I would like more control over how to save the file, not just .png <br/>
 * Add more filetypes to drop down menu present in the file menu.
 * Automatically adjust filetype append based on filetype selected.
 
-**12:** (Planned for Iteration 3) <br/>
+**12:** (Completed Iteration 3) <br/>
 **Title:**  Text Settings GUI <br/>
 **Priority:**  2 <br/>
 **Units (Story Points):** 5 <br/>
