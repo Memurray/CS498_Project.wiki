@@ -210,3 +210,22 @@ None
 ## Direction
 * Team will reconvene in a week
 * Team will prepare for iteration 3
+
+<br/>
+
+# 4/12/19
+
+## Meeting Minutes
+* The team held a meeting for 1 hour
+
+## Attributions
+* Henry worked on a dialog for text options
+* Michael implemented an improved text options dialog
+* Michael added file type choice to the save feature
+* Henry updated the progress report
+
+## Artifacts
+* 
+
+## Direction
+* Team will prepare for final presentation
