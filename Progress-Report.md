@@ -18,9 +18,9 @@
 * Additional text insertion options
 * Further refinements to UI to support massively expanded option sets
 
-## Iteration 4
+## Iteration 4 (Final)
 * Font type/size recognition
-* TBD
+
 
 <br/>
 
