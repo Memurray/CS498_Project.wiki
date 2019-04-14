@@ -33,15 +33,17 @@ The user opens an image and uses the program to automatically replace text in th
 * Determine height of removed region.
 * Render text matching user text based on size data.
 
-**4:** (Planned for Iteration 4)<br/>
+**4:** (Initial Implementation Completed For Final Presentation)<br/>
 **Title:**  Text replace with font detection<br/>
 **Priority:**  3 <br/>
 **Units (Story Points):** 20 <br/>
 The user opens an image and uses the program to automatically replace text in the image with their own text in the same font as the text in the original image.
 <br/>
 **Tasks:**
-* Match font removed to library of fonts.
-* Determine a good way to do this besides more brute-force approaches.
+* Guess Font Size.
+* Prompt user for what letter to match.
+* Render proposed letter in varying fonts.
+* Evaluate fitness function for measuring similarity.
 
 **5:**  (Completed Iteration 1) <br/>
 **Title:**  Bounding box <br/>
